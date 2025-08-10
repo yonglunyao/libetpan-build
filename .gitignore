@@ -39,3 +39,9 @@
 
 # debug information files
 *.dwo
+
+
+/.install/
+/cyrus-sasl/
+/libetpan/
+/openssl/
