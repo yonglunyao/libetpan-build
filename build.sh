@@ -1,4 +1,6 @@
 #!/bin/bash
+# 编译前需要先将build_config.sh中${OHOS_NATIVE_HOME}更改为本机openharmony native SDK路径
+
 git clone -b openssl-3.0.16 https://github.com/openssl/openssl.git
 bash build_openssl.sh
 

@@ -30,6 +30,7 @@ bash autogen.sh
     --host=aarch64-linux \
     --build=x86_64-pc-linux-gnu \
     --prefix=${PREFIX} \
+    --enable-sample=true \
     --with-openssl=${OPENSSL_PATH} \
     --enable-static \
     --disable-shared \
